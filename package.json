@@ -1,0 +1,30 @@
+{
+  "name": "rtlms-backend",
+  "version": "1.0.0",
+  "description": "RT-LMS backend with Neo4j and Express",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "migrate": "node src/scripts/migrate.js",
+    "reset:demo": "node src/scripts/resetDemoData.js",
+    "reset:logs": "node src/scripts/resetDemoData.js --logs-only",
+    "test:e2e": "node src/scripts/e2eDbmsTest.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "neo4j-driver": "^5.25.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
